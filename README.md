@@ -140,7 +140,7 @@ sarcasm-detection/
 ### 1. Install
 
 ```bash
-git clone https://github.com/YOUR_USER/sarcasm-detection.git
+git clone https://github.com/Danial0-01/sarcasm-detection.git
 cd sarcasm-detection
 pip install -r requirements.txt
 ```
