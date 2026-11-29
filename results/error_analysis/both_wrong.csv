@@ -1,0 +1,208 @@
+headline,label,baseline_pred,baseline_prob,bert_prob,bert_pred,headline_words
+"maya angelou, poet, author, civil rights activist, and—holy cow—tony award–nominated actress, college professor, magazine editor, streetcar conductor—really? streetcar conductor? wow—calypso singer, nightclub performer, and foreign journalist, dead at 86",1,0,0.0139865334572991,0.023371694479999996,0,29
+nurses ignore hospital regulations to grant dying man his final wish,0,1,0.7113539636154106,0.9613073,1,11
+tomb of lost egyptian queen discovered,0,1,0.9695202594565964,0.5256806980000001,1,6
+trump retweets video from anti-muslim hate group,1,0,0.0003091484456199,0.00966129104,0,7
+samuel adams apologizes for 'boston sucks' pilsner,1,0,0.2357632156644977,0.12762384238,0,7
+federal reserve vice-chairman roger ferguson: hot or not?,1,0,0.0052874334278143,0.08184900746,0,8
+hundreds of goats invade berkeley,0,1,0.7975407834804396,0.7535245500000001,1,5
+dump trumpers think they need just 57 votes to win,0,1,0.8013597430867504,0.9632557119999999,1,10
+train passengers defend elderly asian couple from racist tirade,0,1,0.5816817803214562,0.5602178120000001,1,9
+liberal activists encourage citizens to call their late-night hosts and urge them to oppose tax plan,1,0,0.1433571816604587,0.4768723434,0,16
+ethan hawke's body found dumped in laurel canyon as 2019 oscar race heats up,1,0,0.1234331031380618,0.06310270288,0,14
+jonathan lipnicki to star as young 'dark helmet' in spaceballs prequel,1,0,0.3102441866800517,0.432946913,0,11
+curiosity captures 360-degree panorama from martian dune,0,1,0.703077971743714,0.90600381,1,7
+scientists get first-ever glimpse of elusive mineral,0,1,0.9878120637028532,0.9593583600000001,1,7
+gary cohn resigns in protest of trump's bigoted comments towards aluminum,1,0,0.0128047000279442,0.00415769468,0,11
+"lifeguard would save drowning man, but who is he to play god?",1,0,0.4551168428121572,0.01167662874,0,12
+boilermakers protest purdue's mascot,1,0,0.0086526637731988,0.06477617234,0,4
+golden retriever mauls 5 in huge victory for pitbull apologists,1,0,0.177378545020528,0.27303817924,0,10
+republicans outraged over redtube censoring of conservative voices,1,0,0.3172405153127152,0.232187619,0,8
+war talks begin at camp goliath,1,0,0.4455881344732619,0.1077705696,0,6
+peter dinklage might've spit his gum into wife's mouth before accepting his emmy,0,1,0.7293107130905997,0.739384936,1,13
+mesmerizing deep ocean 'symphony' finally identified,0,1,0.6469930936771393,0.9594190900000001,1,6
+son possibly made withdrawal with dead mom,0,1,0.7820189425470735,0.9154826899999999,1,7
+who urges end to routine antibiotic use in farm animals to stem rise of superbugs,0,1,0.7016974880331205,0.7390214260000001,1,15
+security camera films meteor streaking across ohio sky,0,1,0.7760702015357339,0.8890583080000001,1,8
+142 plane crash victims were statistically more likely to have died in a car crash,1,0,0.3300116202266633,0.0036662237,0,15
+secretarian violence claims lives of three receptionists,1,0,0.4876092945836627,0.179286148,0,7
+philadelphia goes way overboard on 9/11 security for liberty bell,1,0,0.3366782526615023,0.00938056474,0,10
+ruby tuesday waiter warns jill stein her green party response to trump speech disrupting other diners,1,0,0.1146153277612386,0.10737528489999999,0,16
+police repeatedly shoot tim cook after mistaking iphone for gun,1,0,0.1320393350445124,0.10326235828000001,0,10
+israel builds new settlement to host palestinian peace talks,1,0,0.2209589809922572,0.0322106625,0,9
+gay bishop announces divorce,0,1,0.9461993356490138,0.9681400839999998,1,4
+"mattis, tillerson want blank check to wage illegal war",0,1,0.6522400310672564,0.997719622,1,9
+freddie prinze jr. recovers,0,1,0.8122951172809423,0.77177808,1,4
+republicans blame election losses on democrats,1,0,0.0139298548776845,0.0044858703,0,6
+gun lobbyist warns gun owners could resort to 'bullet box' if they don't like election results,0,1,0.5103904336399275,0.8867099919999999,1,16
+"steve allen: gone, forgotten",1,0,0.001782838341226,0.05925729253999999,0,4
+gamers rejoice! this potion restores 20 hp,1,0,0.0065575943071601,0.00886951232,0,7
+paul ryan calls on trump to take dismantling of america more seriously,1,0,0.391897196594749,0.03379458584,0,12
+"bumgarner perfect, giants one win away",0,1,0.543544621659524,0.9883181560000001,1,6
+grandmother will live on in arguments over her wedding china,1,0,0.0974193595967928,0.01604424264,0,10
+north dakota flooding reminds people of north dakota's existence,1,0,0.1845469951297723,0.13189136427999998,0,9
+kite flyer in the zone,1,0,0.0629974044534324,0.11905674294000002,0,5
+ann coulter attacks trump for cowardly backing down from full on race war,1,0,0.1266869044231209,0.33721282779999995,0,13
+cnn anchor interviews al jazeera anchor who interviewed libyan rebels,1,0,0.0405255083708565,0.0375021781,0,10
+trump slams worldwide jewish conspiracy for not doing more to prevent synagogue shooting,1,0,0.043752073558912,0.00819822718,0,13
+hurricane bitch hits florida,1,0,0.1702704265056659,0.0660559628,0,4
+activists petition cupcake kingdom to address adorable housing crisis,1,0,0.1066222994821021,0.1942687781,0,9
+restaurant bartender leaves a single beer out to remember fallen soldier,0,1,0.9333596242833746,0.961491444,1,11
+hillary clinton sets personal single rep squat record while watching bernie sanders on gym tv,1,0,0.1089859454208486,0.21312701380000001,0,15
+root beer float ice cream,0,1,0.7539477205059447,0.9209472999999999,1,5
+botanists making great strides in stem research,1,0,0.3693552743235618,0.04496741076,0,7
+entertainment lawyer 'fighting the good fight',1,0,0.011127208208601,0.49494656680000004,0,6
+'take your kid to work day' results in npr newscast shutting down for full minute,0,1,0.8273766954410581,0.997662192,1,15
+network pushes the 'dumbing it down' envelope,1,0,0.116707406271943,0.02562279368,0,7
+"man captures ross perot, is granted three wishes",1,0,0.3971266010040201,0.008900216168,0,8
+national enquirer turns on michael cohen,0,1,0.934985900047916,0.981660668,1,6
+trump resigns from presidents local 150 in protest of unions,1,0,0.2238760068330993,0.0939793296,0,10
+christina aguilera is barely recognizable on paper magazine cover,0,1,0.7969177444695215,0.68365777,1,9
+new anti-drug campaign thinks emojis will finally get teens to listen,0,1,0.8045635608328683,0.968767124,1,11
+report: some russian soldiers quit army over ukraine war,0,1,0.8994564206829226,0.572141506,1,9
+travel channel blows its 'bed and breakfasts of new england' wad,1,0,0.0556670277512482,0.17459753654,0,11
+linebacker faces suspension for genocide,1,0,0.1574419752675916,0.0225733827,0,5
+interior department aims to slice section from endangered species act,0,1,0.9684660251597824,0.9918341319999999,1,10
+woman plunges 6 feet down open new jersey cellar,0,1,0.9508543441223404,0.9792329000000001,1,9
+aol instant messenger to sign off forever after 20 years,0,1,0.6183178592701654,0.9894745119999999,1,10
+texans brace for president's response to hurricane,1,0,0.2069753173717786,0.0968386668,0,7
+nation just goes ahead and decides 'freedom prevails over hate' is lesson of 9/11,1,0,0.0418649785855102,0.474649352,0,14
+viral video sparks national debate around drumming in public,1,0,0.1730775095214602,0.20119102780000003,0,9
+literally no one supports lincoln chafee in latest poll,0,1,0.756493104934325,0.9098200280000001,1,9
+u.s-backed syrian rebels' pleas for help likely to go unanswered,0,1,0.5888501761754898,0.576152406,1,10
+full-circle friendship rooted in triple negative breast cancer,0,1,0.9559346998762348,0.5155117307999999,1,8
+nato airstrike destroys key taliban day care center,1,0,0.3182679432260185,0.264485816,0,8
+"4 copy editors killed in ongoing ap style, chicago manual gang violence",1,0,0.0460531038328344,0.18385501174000002,0,12
+"prince harry, meghan markle debating between hawaiian luau- or 'x-files'-themed wedding",1,0,0.2144339419230714,0.3944762196,0,11
+head-in-sand purists,0,1,0.91900296967637,0.92279035,1,2
+graffiti artists give miami neighborhood wall-to-wall makeover,0,1,0.9223821691775588,0.616452784,1,7
+congress passes natural disaster digital-enhancement funding,1,0,0.3271541660108621,0.1772085294,0,6
+little league pitcher totally in awe after giving up grand slam,0,1,0.967874049568537,0.9924206779999999,1,11
+enjoyment of steve miller band's 'jungle love' last piece of common ground in america,1,0,0.3993760416785977,0.2515747539,0,14
+senate can't pass methane rollback so interior decides to do it anyway,0,1,0.7235493070788019,0.9476091,1,12
+internet charmed by viral photo of teen working to pay for first real date,0,1,0.8629047039084975,0.9933027500000001,1,14
+"bob iger: at disney, we live every day in terror that you'll turn on superhero movies",1,0,0.0296850157578012,0.05160548878,0,16
+ivana trump calls ex-husband to ask him what he did to her beautiful baby boy,1,0,0.2804123589242287,0.011476078179999998,0,15
+95-year-old woman uses lottery winnings to join 21st century,0,1,0.9713341375793556,0.984610562,1,9
+trinidad and tobago issues commemorative leonardo dicaprio postage stamp,1,0,0.3321006909733463,0.23541825000000002,0,9
+prego marketing new marinara as 'the premiere sauce for the #metoo moment',1,0,0.10500291201135,0.16742335420000004,0,12
+'toy story 4' coming to theaters in 2019,0,1,0.7303300560966504,0.6693939560000001,1,8
+eddie murphy receives mark twain prize at kennedy center,0,1,0.6877475973348893,0.904054818,1,9
+astronomers discover most distant galaxy yet,0,1,0.9762795080581672,0.8786884519999999,1,6
+gladys knight sues to remove name from chicken and waffle restaurant,0,1,0.6079360828195866,0.938875182,1,11
+sweden to experiment with six-hour workday,0,1,0.9945392975125162,0.965312518,1,6
+"mike pence criticizes venezuela's use of torture, starvation on non-homosexual citizens",1,0,0.4626747089838046,0.1662411496,0,11
+garroting survivors call for wire ban,1,0,0.112885194188224,0.1524687283,0,6
+"epa accidentally spills millions of gallons of waste, turning river orange",0,1,0.984308299597439,0.950063038,1,11
+"lost jack london manuscript, 'the doggy,' found",1,0,0.4351516329026512,0.32246269439999997,0,7
+greg behrendt releases new book for children: your parents aren't that into you,1,0,0.1238198133631061,0.2571044616,0,13
+airman gets heartwarming welcome home from sorority sisters,0,1,0.8201961739771596,0.926681726,1,8
+teen breaks rules in socially accepted ways,1,0,0.0446068581837258,0.43577821200000005,0,7
+fake melania trump dreams of day she'll retire role as donald's wife on 'colbert',0,1,0.6623103823538398,0.993268088,1,14
+santa obliges dad of sleeping boy by snoozing on camera,0,1,0.9873942878151644,0.9933533000000001,1,10
+man records every detail of his life for 5 years,0,1,0.8078111500481487,0.9753898199999999,1,10
+sec replay official overturns 'roe v. wade',1,0,0.0517996536761926,0.2822055212,0,7
+mueller ain't going away,0,1,0.907910076309595,0.98022019,1,4
+paul rudd celebrates kansas city royals' win by getting showered with beer,0,1,0.6867415012159415,0.587897874,1,12
+man floating in bubble rescued,0,1,0.9151455145279694,0.9935991599999999,1,5
+comey warns democrats that having leftist politics gets you on the fbi watchlist,1,0,0.0122117705326556,0.003823344128,0,13
+boehner vows to leave successor with clean slate,0,1,0.7540987904020946,0.9943306300000001,1,8
+men behaving badly,0,1,0.6645877918745523,0.98514711,1,3
+faa to ban plane crashes,1,0,0.2254797059147123,0.11878102319999999,0,5
+giuliani says kim jong-un begged like a has-been-politician-turned-hack-attorney trying to get a job at the white house,1,0,0.0365276627031791,0.42248292240000007,0,17
+poll: millennials more open to idea of slavery reparations,0,1,0.7884798092195314,0.968936094,1,9
+saudi arabia officially lifts ban on female monster truck rallies,1,0,0.0942410117676292,0.14954223778,0,10
+"chuck e. cheese's announces new lower prices, but the restaurants will be dirtier",1,0,0.4904452381255753,0.3910423354,0,13
+naacp calls for more diversity in police lineups,1,0,0.068211457384955,0.3355131904,0,8
+income inequality emerges as key topic to avoid in 2014 elections,1,0,0.211240499937047,0.019553217159999997,0,11
+"woman agrees to pay for wrong lottery ticket, then wins $5 million",0,1,0.6130888695097255,0.637454254,1,12
+newly-discovered smallpox vials more dangerous than thought,0,1,0.9256781674171954,0.989574438,1,7
+indianapolis sports reporter pours his little heart out in peyton manning retirement column,1,0,0.3358494287188905,0.1244644872,0,13
+kitten valiantly attempts high five,0,1,0.5304117229219051,0.95067415,1,5
+supreme court to consider lifting class-action bar for millions of workers,0,1,0.986403489303596,0.771640176,1,11
+u.s. braces for separate floods as joaquin leaves bahamas,0,1,0.8958344127752511,0.77534706,1,9
+check it out: deer,1,0,0.4106147712003787,0.0072285398,0,4
+south dakota asked to water north dakota's crops over the weekend,1,0,0.0454501146404847,0.0179993954,0,11
+amazon admits alexa device eavesdropped on portland family,0,1,0.9725997097316824,0.8963647339999999,1,8
+cnn releases photos of 3 obese mexican women suspected in boston bombing,1,0,0.265927320458322,0.014353628339999999,0,12
+authorities praise twitter users' rapid response to virginia shooting,1,0,0.0358744720820169,0.056968244439999996,0,9
+scientists crack mystery of tiny traveling plants,0,1,0.9730773518948636,0.967315666,1,7
+scalia's utter moral failure exposed,0,1,0.626183601156012,0.98417873,1,5
+gop throws all financial support behind one candidate,1,0,0.1864550619626293,0.11037597215999999,0,8
+nestle to switch to cage-free eggs in u.s. by 2020,0,1,0.9748008872418464,0.7376973179999999,1,10
+are we meeting the needs of our nation's rich?,1,0,0.1441301494470414,0.00208766,0,9
+enormous grace slick threatens california coastline,1,0,0.0554433851278888,0.38799882880000003,0,6
+art-house summer films not to be missed,0,1,0.854899580358578,0.98854265,1,7
+angelina jolie coming for your baby,1,0,0.1031471806744455,0.0624378802,0,6
+obamacare helps uninsured americans become blindingly enraged at insurance companies,1,0,0.266146242019203,0.16761932842,0,10
+gop leaders move goalposts on opposing trump to him being filmed masturbating on u.s. flag in arlington cemetery,1,0,0.3462252727759685,0.1986620068,0,18
+man jumps from hotel's 45th floor with jet pack,0,1,0.9880886617531096,0.927280286,1,9
+assistant manager accused of sexual indiscrimination,1,0,0.2609262740859315,0.04259256499999999,0,6
+nra publishes tips for staying safe while committing a mass shooting,1,0,0.0259064590432584,0.17759504376,0,11
+germany disavows ties with the scorpions,1,0,0.010813941184297,0.05499215040000001,0,6
+tonight: house faces his greatest challenge yet,1,0,0.0455073735860439,0.003584322502,0,7
+indiana becomes fourth state to ban great sex,1,0,0.3572914855786538,0.35969385432,0,8
+fidelity matches some ira contributions,0,1,0.9204257212995992,0.903308186,1,5
+hobby lobby to improve work performance through biblical punishments,0,1,0.9566914849846804,0.997228174,1,9
+stoner-turned-doctor sees dark side of pot,0,1,0.7382930409570603,0.9965587640000001,1,6
+"rover runs into trouble, turns back",0,1,0.9109401321721238,0.612736722,1,6
+ice agents hurl pregnant immigrant over mexican border to prevent birth on u.s. soil,1,0,0.1795988840308029,0.27102550997999997,0,14
+"asian tsunami, hurricane katrina, kashmir earthquake battle for natural disasty award",1,0,0.1716414931950276,0.41237572599999994,0,11
+microsoft unveils next best thing to teleportation,0,1,0.9914962248970072,0.99626672,1,7
+knobby-faced beast may be earliest known to stand tall on all fours,0,1,0.9558134361601542,0.9970361480000001,1,12
+"great, now it's turned into a whole big thing",1,0,0.299481109916309,0.01663105468,0,9
+"3,500-year-old dagger was used as a doorstop",0,1,0.5246931379613221,0.937087136,1,7
+defiant londoners sit in the street for ramadan evening meal after high-rise fire,0,1,0.8364199959514576,0.9860585159999999,1,13
+surprise bidder for weinstein company wants embattled studio to be led by women,0,1,0.7527863948504263,0.9819041480000001,1,13
+trump honors sacrifices civil rights activists will have to make under his presidency,1,0,0.0456072755033261,0.024778934845999998,0,13
+woman survives 7-story plunge from parking garage in bmw,0,1,0.729797960882129,0.7692071319999999,1,9
+lots of parents know this scenario,0,1,0.6014432477397933,0.924499756,1,6
+u.s. fish and wildlife officials release photos of missing perch,1,0,0.0948493237479481,0.28698915659999996,0,10
+east st. louis rated 'number one city in america' by poverty magazine,1,0,0.4371508234414845,0.1487480482,0,12
+mike pence takes oath of office as country's next vice president,0,1,0.818349270871807,0.9838415899999999,1,11
+scientists identify possible cause of huge ice shelf collapse,0,1,0.9741311784964192,0.6481613960000001,1,9
+university of kansas plans to create meditation room,0,1,0.5183031734139905,0.9788558860000001,1,8
+those we lost in 2011,1,0,0.4481653948113653,0.001759505924,0,5
+bionic fingertip restores amputee's sense of touch,0,1,0.8339127431235072,0.996670878,1,7
+new tech-support caste arises in india,1,0,0.1718791803741943,0.36550946399999995,0,6
+another disgusting operation proves john mccain is healthy,1,0,0.2190920448390834,0.11237353872,0,8
+bill cosby mug shot released,0,1,0.5788824892682312,0.8787822000000001,1,5
+emeritus pope benedict to attend weekend's canonizations,0,1,0.7506666325888421,0.992227246,1,7
+new swiss army phone may pose health risks,1,0,0.0981739286995759,0.22164163489999994,0,8
+trump claims substantial portions of the u.s.-mexico laser forcefield have already been built,1,0,0.0643084124806445,0.20110290060000002,0,13
+nra spokesman: a hebrew?,1,0,0.0002774716207457,0.2567471802,0,4
+twelve more pie-fucking movies in the works,1,0,0.2581099704816994,0.2234805626,0,7
+putin picks ex-defense official as new ambassador to u.s.,0,1,0.6631595960111734,0.820352396,1,9
+man surprises girlfriend by drawing them in different animation styles,0,1,0.9981788965785288,0.9858522799999999,1,10
+progressive charter school doesn't have students,1,0,0.2481695776992558,0.3002215282,0,6
+mitt romney: 'we've gotta rethink campaign finance',0,1,0.846055977631217,0.980341918,1,7
+scientists discover tiniest hedgehog ever,0,1,0.9985211341215884,0.9950913480000001,1,5
+mark wahlberg prays god will forgive him for this movie role,0,1,0.5256173346893854,0.876112792,1,11
+clinton announces transition leadership should she win in november,0,1,0.5523662352857486,0.513995492,1,9
+facebook addresses accusations of silencing conservative voices by deleting barack obama's profile,1,0,0.2884180293296049,0.0220355423,0,12
+man missing after explosion was saving up to return to home country,0,1,0.9778966322658516,0.915042788,1,12
+spring cleaning life hacks,0,1,0.5506986475733051,0.97032743,1,4
+u.n. warns trump may be 7 months away from acquiring nuclear weapons,1,0,0.1233680925710708,0.27696618999999995,0,12
+48 syrian civilians massacred during claire danes' emmy award acceptance speech,1,0,0.1636030943376808,0.03143702183999999,0,11
+lincoln memorial pool to be drained after 80 ducklings die,0,1,0.9699596223056732,0.9888817500000002,1,10
+obama turns 50 despite republican opposition,1,0,0.0164824841281649,0.3745505764,0,6
+aircraft laser strikes soar to all-time high,0,1,0.9857920824782594,0.8374288240000001,1,7
+hollywood talent agency ditches usual oscar party in favor of anti-trump rally,0,1,0.5381446355443638,0.9343101,1,12
+new ad preys on people with 'ideas',1,0,0.4748862609344834,0.17540861359999999,0,7
+compassionate trump issues full presidential pardon for robert mueller,1,0,0.184112042580101,0.05869842552,0,9
+actor nils hognestad performs in front of a live audience on some assembly required,0,1,0.656661211612003,0.786132128,1,14
+world's first successful penis transplant results in pregnancy,0,1,0.9289521156418882,0.8632430919999999,1,8
+google's 9/11 homepage design stirs controversy,1,0,0.132730633166854,0.00203129312,0,6
+cop who shot unarmed black man let off with a promotion,1,0,0.2058455155532364,0.012852061179999999,0,11
+edge of tomorrow as spiritual travel metaphor,0,1,0.9053927823065336,0.7346485631999999,1,7
+ohio state hires jim tressel as head football coach,1,0,0.3927500359932381,0.06622606019999999,0,9
+tesla announces major upgrade to original roadster,0,1,0.9036274960302538,0.9964493620000001,1,7
+pixies release secret song for record store day,0,1,0.6535170206935896,0.6077445048000001,1,8
+trash reading,0,1,0.9467151486857516,0.643882066,1,2
+republican coma candidate dominates gop debate,1,0,0.4310295448167656,0.19897126671999998,0,6
+reggie white to host fox's when atheletes talk,1,0,0.2361866794237029,0.19930894032,0,8
+cockatiel can't take a punch,1,0,0.174703828123641,0.3246559776,0,5
+'got' season finale hints at appearance of that one big character,0,1,0.7641141874329906,0.9954366419999999,1,11
+'very special' constitutional amendment to take on alcoholism,1,0,0.4985572520677699,0.024791628313999996,0,8
+"single-parent families get 'a' rating ,from drug kingpin",1,0,0.0219623220945168,0.012900776459999999,0,8
+teen disfigured by catcaller's pipe attack,0,1,0.5271420696906773,0.7629702799999999,1,6

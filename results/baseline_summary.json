@@ -1,0 +1,29 @@
+{
+  "logreg": {
+    "best_params": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "keep_punct": true,
+      "C": 10
+    },
+    "val_f1_macro": 0.8727978840361075,
+    "test_f1_macro": 0.8723986304758583
+  },
+  "svm": {
+    "best_params": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "keep_punct": true,
+      "C": 3
+    },
+    "val_f1_macro": 0.8737107910002918,
+    "test_f1_macro": 0.8755798287550982
+  },
+  "best_by_val": "baseline_svm"
+}

@@ -1,0 +1,21 @@
+{
+  "baseline": "baseline_svm",
+  "baseline_f1_macro": 0.8755798287550982,
+  "bert_f1_macro_mean": 0.9277183321669911,
+  "bert_f1_macro_per_seed": {
+    "bert_seed123": 0.9276864791401433,
+    "bert_seed13": 0.9249853963086019,
+    "bert_seed2024": 0.9286625891132532,
+    "bert_seed42": 0.9284408998677276,
+    "bert_seed87": 0.9288162964052292
+  },
+  "mean_diff": 0.052138503411892856,
+  "bootstrap_ci95": [
+    0.0437653904249882,
+    0.06067736852229682
+  ],
+  "bootstrap_p": 0.0,
+  "ttest_t": 73.4082908234241,
+  "ttest_p": 2.0636389149070737e-07,
+  "verdict": "BERT significantly better than baseline"
+}
