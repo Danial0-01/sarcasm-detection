@@ -2,8 +2,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
-# dataset and large artifacts are not committed
-data/*
-!data/.gitkeep
+# generated at run time
+data/splits/
 models/*
 !models/.gitkeep

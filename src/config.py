@@ -19,3 +19,7 @@ MODEL_SEEDS = [13, 42, 87, 123, 2024]
 
 LABEL_NAMES = {0: "Non-Sarcastic", 1: "Sarcastic"}
 BERT_NAME = "bert-base-uncased"
+
+# Optional: Hugging Face Hub id of an uploaded fine-tuned model (e.g. "your-user/sarcasm-bert").
+# If models/bert_seed42 is missing, predict.py loads this instead, so no retraining is needed.
+HF_HUB_MODEL = None

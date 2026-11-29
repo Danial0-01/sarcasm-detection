@@ -64,7 +64,7 @@ Output: Sarcastic (Class 1, Confidence: 0.94)
 
 **Why headlines?** Earlier work relied on Twitter and hashtag supervision (`#sarcasm`), which brings label noise and ungrammatical text. Professionally written headlines give cleaner labels and fewer spelling artifacts.
 
-> 📥 Download `Sarcasm_Headlines_Dataset_v2.json` and place it in `data/` (git-ignored). Preprocessing normalises whitespace and removes empty, duplicate, and label-conflicting headlines, so final counts may be marginally lower than above.
+> 📥 The file `Sarcasm_Headlines_Dataset_v2.json` lives in `data/` (credit: Misra & Arora; check the Kaggle page for the licence). Preprocessing normalises whitespace and removes empty, duplicate, and label-conflicting headlines, so final counts may be marginally lower than above.
 
 ---
 
@@ -116,7 +116,7 @@ flowchart LR
 sarcasm-detection/
 ├── README.md
 ├── requirements.txt
-├── data/                    # dataset + generated splits (git-ignored)
+├── data/                    # dataset file (splits are generated at run time)
 ├── src/
 │   ├── config.py            # paths, seeds
 │   ├── data.py              # load, clean, stratified split
@@ -127,7 +127,7 @@ sarcasm-detection/
 │   ├── error_analysis.py    # model disagreement analysis
 │   └── predict.py           # single-headline inference
 ├── notebooks/
-│   └── colab_run.ipynb      # one-click Colab run
+│   └── sarcasm_detection.ipynb  # MAIN NOTEBOOK: setup, data, methods, results, Try it
 ├── scripts/
 │   └── run_all.sh           # full pipeline
 └── results/                 # metrics, plots, predictions
@@ -169,7 +169,9 @@ python -m src.predict "Area man thrilled to be stuck in traffic again" --model b
 
 ### ☁️ No GPU? Use Colab
 
-Open `notebooks/colab_run.ipynb` in Google Colab, select a **T4 GPU**, and run the cells. Each BERT seed takes roughly 10–15 minutes.
+Open `notebooks/sarcasm_detection.ipynb` in Google Colab, select a **T4 GPU**, and use *Runtime → Run all*. Set `RETRAIN = True` in Section 4 to retrain BERT (about 15 minutes per seed); otherwise saved predictions in `results/` are reused. The *Try it* section classifies any headline without retraining.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Danial0-01/sarcasm-detection/blob/main/notebooks/sarcasm_detection.ipynb)
 
 ---
 
