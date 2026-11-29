@@ -42,7 +42,7 @@ Better sarcasm detection helps downstream tasks such as content moderation, sent
 
 ```text
 Input : "Oh great, another 2-hour train delay on a Monday morning, best start to the week!"
-Output: Sarcastic (Class 1, Confidence: 0.94)
+Output: Sarcastic (Class 1, Confidence: 0.94)  [illustrative format]
 ```
 
 ---
@@ -177,15 +177,17 @@ Open `notebooks/sarcasm_detection.ipynb` in Google Colab, select a **T4 GPU**, a
 
 ## 📊 Results
 
-> 🚧 *To be filled in after running the experiments. See `results/metrics_summary.csv` and `results/significance_summary.json`.*
+Test set: 5,701 headlines (same split for every model). Full outputs are in `results/` (`metrics_summary.csv`, `significance_summary.json`, `error_analysis/`).
 
 | Model | Macro F1 | Accuracy |
 |:---|:---:|:---:|
-| TF-IDF + Logistic Regression | – | – |
-| TF-IDF + Linear SVM | – | – |
-| **BERT** (mean ± std, 5 seeds) | – | – |
+| TF-IDF + Logistic Regression | 0.8724 | 0.8727 |
+| TF-IDF + Linear SVM (best baseline, chosen on dev set) | 0.8756 | 0.8760 |
+| **BERT** (mean ± std, 5 seeds) | **0.9277 ± 0.0016** | **0.9279 ± 0.0016** |
 
-**Significance:** BERT − baseline macro-F1 difference: `–` (95% CI: `–`), McNemar p = `–`
+**Significance:** BERT − SVM macro-F1 difference = **+0.052** (paired-bootstrap 95% CI [0.044, 0.061]); McNemar's exact test p < 10⁻²⁷ for every seed. On this dataset and split, fine-tuned BERT is significantly better than the TF-IDF baselines.
+
+**Note:** the models learn from the *outlet* (The Onion vs. HuffPost), not human sarcasm judgements, and they can misclassify informal or out-of-domain text. See the Limitations section and the report.
 
 ---
 
